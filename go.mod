@@ -7,7 +7,7 @@ tool github.com/golangci/golangci-lint/v2/cmd/golangci-lint
 require (
 	github.com/jackc/pgx/v5 v5.11.0
 	github.com/shoenig/test v1.13.2
-	github.com/yuin/goldmark v1.8.4
+	github.com/yuin/goldmark v1.8.7
 )
 
 require (
